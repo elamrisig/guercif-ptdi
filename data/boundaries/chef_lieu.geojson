@@ -1,0 +1,19 @@
+{
+"type": "FeatureCollection",
+"name": "chef lieu guercif",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "name": "Houara Oulad Raho" }, "geometry": { "type": "Point", "coordinates": [ -3.2266331, 34.1447184 ] } },
+{ "type": "Feature", "properties": { "name": "Barkine " }, "geometry": { "type": "Point", "coordinates": [ -3.8438198, 33.7664834 ] } },
+{ "type": "Feature", "properties": { "name": "Oulad Bourima" }, "geometry": { "type": "Point", "coordinates": [ -3.7492089, 34.3538462 ] } },
+{ "type": "Feature", "properties": { "name": "Lamrija" }, "geometry": { "type": "Point", "coordinates": [ -3.2790606, 33.9912468 ] } },
+{ "type": "Feature", "properties": { "name": "Tamgilt" }, "geometry": { "type": "Point", "coordinates": [ -4.0137421, 33.6449033 ] } },
+{ "type": "Feature", "properties": { "name": "Taddart" }, "geometry": { "type": "Point", "coordinates": [ -3.583368, 34.21615 ] } },
+{ "type": "Feature", "properties": { "name": "Assebbab " }, "geometry": { "type": "Point", "coordinates": [ -3.5043065, 33.9706091 ] } },
+{ "type": "Feature", "properties": { "name": "Ras Laksar" }, "geometry": { "type": "Point", "coordinates": [ -3.7641663, 34.0445424 ] } },
+{ "type": "Feature", "properties": { "name": "Mazguitam" }, "geometry": { "type": "Point", "coordinates": [ -3.641508, 34.499625 ] } },
+{ "type": "Feature", "properties": { "name": "Guercif" }, "geometry": { "type": "Point", "coordinates": [ -3.352345, 34.225576 ] } },
+{ "type": "Feature", "properties": { "name": "Rchida " }, "geometry": { "type": "Point", "coordinates": [ -3.2177146, 33.8648451 ] } },
+{ "type": "Feature", "properties": { "name": "Saka" }, "geometry": { "type": "Point", "coordinates": [ -3.414615, 34.618565 ] } }
+]
+}
